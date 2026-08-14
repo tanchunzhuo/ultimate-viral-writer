@@ -1,0 +1,36 @@
+{
+  "name": "tanchunzhuo-skills",
+  "owner": {
+    "name": "tanchunzhuo",
+    "url": "https://github.com/tanchunzhuo"
+  },
+  "metadata": {
+    "description": "tanchunzhuo 的中文写作 Skill 市场，收录终极爆款写作专家等 Skill。",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ultimate-viral-writer",
+      "source": "./plugins/ultimate-viral-writer",
+      "description": "终极爆款写作专家。融合大V战略方法论、活人感表达铁律、卡兹克实战技巧（HKR质检/五种原型/修辞库）、咪蒙爆款标题工业化A/B测试，以及严格的防封禁与反AI味红线。用于公众号文章、知乎回答、长文草稿与素材扩写。",
+      "version": "1.0.0",
+      "author": {
+        "name": "tanchunzhuo",
+        "url": "https://github.com/tanchunzhuo"
+      },
+      "homepage": "https://github.com/tanchunzhuo/ultimate-viral-writer",
+      "repository": "https://github.com/tanchunzhuo/ultimate-viral-writer",
+      "license": "MIT",
+      "category": "writing",
+      "keywords": [
+        "writing",
+        "chinese",
+        "viral",
+        "copywriting",
+        "公众号",
+        "爆款",
+        "反AI味"
+      ]
+    }
+  ]
+}
